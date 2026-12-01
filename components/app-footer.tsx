@@ -21,6 +21,9 @@ export function AppFooter({ maxWidth = "5xl" }: AppFooterProps) {
         <Link href="/faq" className="link-accent px-1">
           FAQ
         </Link>
+        <a href="https://labs.anaskhan.me/togoo" target="_blank" rel="noopener noreferrer" className="link-accent px-1">
+          Labs
+        </a>
         <a href="https://github.com/anxkhn/togoo" target="_blank" rel="noopener noreferrer" className="link-accent px-1">
           GitHub
         </a>

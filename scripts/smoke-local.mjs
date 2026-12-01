@@ -98,7 +98,13 @@ try {
   await request(`/api/events/${event.event_id}/finalize`, {
     method: "POST",
     headers: { "x-organizer-token": event.organizer_token },
-    body: JSON.stringify({ slot_start: selected.start, slot_end: selected.end }),
+    body: JSON.stringify({
+      slot_start: selected.start,
+      slot_end: selected.end,
+      location_name: "Corner Bistro",
+      location_address: "120 Market St, Suite 4",
+      google_maps_url: "https://maps.google.com/?q=120+Market+St",
+    }),
   });
   pass("final slot accepted");
 

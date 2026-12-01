@@ -491,7 +491,7 @@ export default function NewEventPage() {
             <div className="space-y-5">
               <Input
                 label="Organizer name"
-                placeholder="e.g., Anas"
+                placeholder="e.g., Alex"
                 value={form.organizer_name}
                 onChange={(e) => set("organizer_name", e.target.value)}
                 error={stepOneErrors.organizer_name}

@@ -1,6 +1,7 @@
 node_modules/
 dist/
 .wrangler/
+debut-output/
 
 .env
 .env.*

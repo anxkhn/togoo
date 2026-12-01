@@ -585,6 +585,8 @@ export default function OrganizerDashboard() {
   const headers = { "x-organizer-token": token };
 
   const fetchDashboard = useCallback(async () => {
+    if (!eventId || !token) return;
+    setPageError("");
     try {
       const [eventRes, participantsRes] = await Promise.all([
         fetch(clientApi.event(eventId), { headers }),
@@ -620,6 +622,7 @@ export default function OrganizerDashboard() {
   }, [eventId, token]);
 
   const fetchRecommendations = useCallback(async () => {
+    if (!eventId || !token) return;
     setRecLoading(true);
     setRecError("");
     try {

@@ -178,7 +178,7 @@ Body:
     { "start_time": 1764504000, "end_time": 1764511200 }
   ],
   "preferences": {
-    "preferred_area": "Indiranagar",
+    "preferred_area": "Downtown",
     "food_preference": "veg",
     "budget_preference": "medium",
     "preferred_day_type": "weekend",
